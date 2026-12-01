@@ -34,7 +34,7 @@ More details will continue to be updated on our [Hotel page](/hotel).
 
 ## Dealers and Artists Alley
 
-Dealers Room applications have now closed, and curation and selection will happen between November and January 2027, with approved applicants notified no later than mid-January (before Hotel openings). Artists Alley lottery signups will be announced later in 2027.
+Dealers Room applications have now closed. The curation and selection process will happen between November and January 2027, with approved applicants notified no later than mid-January (before hotel openings). Artists Alley lottery signups will be announced later in 2027.
 
 ## Staff and Volunteer Opportunities
 
@@ -46,7 +46,7 @@ Our Events team is still preparing and testing out all the forms and things, but
 
 ## River Cruises
 
-River Cruise tickets are available to purchase on our registration platform! Whether you’re looking for awesome photo opportunities or want to enjoy a beautiful sunset on the river, these cruises are always a popular way to enjoy both the city of Pittsburgh and hanging out with fellow furries. You can find available tickets by going onto our Registration system and viewing the “Event Store”. Details about 2027 pricing and timeslots will be updated prior to tickets opening on the [River Cruises page](/anthrocon-river-cruises).
+River Cruise tickets are available to purchase on our registration platform! Whether you’re looking for awesome photo opportunities or want to enjoy a beautiful sunset on the river, these cruises are always a popular way to enjoy both the city of Pittsburgh and hanging out with fellow furries. You can find available tickets by going onto our Registration system and viewing the “Event Store”. Find the 2027 river cruise schedule and instructions on the [River Cruises page](/anthrocon-river-cruises).
 
 ## Stay Up to Date with the Latest Announcements
 
