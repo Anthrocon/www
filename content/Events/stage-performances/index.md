@@ -19,14 +19,19 @@ Anthrocon’s stages showcase the best of furry-centric talent to our attendees,
 ## Anthrocon Tonight
 
 Anthrocon Tonight is Anthrocon’s annual attendee talent show, where YOU are the star!
-If you would like to participate, please read the rules and apply online at the link below:
 
-{{< center >}}{{< button href="https://docs.google.com/forms/d/e/1FAIpQLSf6dErgSbNy9RYsZHSMNR9Z-4jdjj4WX1jIQycyELYUkG7MIw/viewform" >}}Apply for Anthrocon Tonight{{< /button >}}{{< /center >}}
+Submissions for Anthrocon Tonight will open closer to Anthrocon 2027.
 
 <--->
 
 {{< img src="LUAU-6964.jpg" alt="An otter performing the guitar on Anthrocon's performance stage." hint="picture" attr="Hokuloa Luau" >}}
 {{< /columns >}}
+
+***
+
+Stage performance submissions for Anthrocon 2027 are now open! Please fill out the form at the link below. Submissions will remain open until 11:59 PM Eastern Daylight Time on March 31, 2027. Please do not use this form for panel submissions or Anthrocon Tonight submissions.
+
+{{< center >}}{{< button href="https://www.anthrocon.org/" >}}Apply for a Stage Performance{{< /button >}}{{< /center >}}
 
 ***
 
@@ -49,7 +54,7 @@ Anthrocon **DOES** provides the following items **based on performance type**:
 
 ### Acknowledgments
 
-In submitting your performance application for Anthrocon 2026, you accept and acknowledge the following:
+In submitting your performance application for Anthrocon 2027, you accept and acknowledge the following:
 
 1. Submission does not guarantee acceptance.
 2. Equipment requests are not guaranteed.
