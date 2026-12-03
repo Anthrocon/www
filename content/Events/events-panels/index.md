@@ -27,7 +27,7 @@ weight: 10
 
 Panel and event submissions for Anthrocon 2027 are now open! Submissions will close at 11:59 PM Eastern Daylight Time on March 31, 2027.
 
-{{< center >}}{{< button href="https://www.anthrocon.org/" >}}Apply Online{{< /button >}}{{< /center >}}
+{{< center >}}{{< button href="https://anthrocon.conbooker.com/2027/form/panel" >}}Apply Online{{< /button >}}{{< /center >}}
 {{< /columns >}}
 
 ***
@@ -89,7 +89,7 @@ If you’ve got an interesting topic or talent you’d love to share with our co
 
 Ready to submit your panel or meet-up idea for Anthrocon 2027? We'd love to hear about it — applications are now available online until March 31, 2027. If you have any questions about your application, please reach out to <events@anthrocon.org>.
 
-{{< center >}}{{< button href="https://www.anthrocon.org/" >}}Apply Online{{< /button >}}{{< /center >}}
+{{< center >}}{{< button href="https://anthrocon.conbooker.com/2027/form/panel" >}}Apply Online{{< /button >}}{{< /center >}}
 
 ***
 

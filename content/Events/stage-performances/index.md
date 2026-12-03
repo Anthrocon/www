@@ -31,7 +31,7 @@ Submissions for Anthrocon Tonight will open closer to Anthrocon 2027.
 
 Stage performance submissions for Anthrocon 2027 are now open! Please fill out the form at the link below. Submissions will remain open until 11:59 PM Eastern Daylight Time on March 31, 2027. Please do not use this form for panel submissions or Anthrocon Tonight submissions.
 
-{{< center >}}{{< button href="https://www.anthrocon.org/" >}}Apply for a Stage Performance{{< /button >}}{{< /center >}}
+{{< center >}}{{< button href="https://anthrocon.conbooker.com/2027/form/performance" >}}Apply for a Stage Performance{{< /button >}}{{< /center >}}
 
 ***
 
