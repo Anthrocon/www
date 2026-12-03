@@ -16,21 +16,18 @@ weight: 10
 
 # Events and Panels at Anthrocon
 
-> Updated content for Anthrocon 2027 will be added to this page in the future. You can still reference info details on this page for future planning, but they are subject to change. Stay tuned to our social media and announcement channels.
-
 {{< center >}}Anthrocon features a variety of events and panels over the weekend. From outdoor parades to learning new crafts and social meetups, you’ll have plenty to do!{{< /center >}}
 
-{{< center >}}[Policies and Rules](#anthrocon-event-policies-and-rules) - [Frequently Asked Questions](#frequently-asked-questions){{< /center >}}
+{{< center >}}[Policies and Rules](#anthrocon-event-policies-and-rules) - [Host an Event](#apply-to-host-an-event) - [Frequently Asked Questions](#frequently-asked-questions){{< /center >}}
 
 {{< columns >}}
 {{< img src="2023+Aisling+DSC_5264.jpg" alt="A panelist presenting their panel using a projector and digital drawings for Anthrocon 2023." hint="picture" attr="Aisling Wolf" >}}
 
 <--->
 
-The online schedule is now available to view on Venvi! Check out what’s happening at Anthrocon 2026 - our Events team is continuing to make updates and additions and will finalize all hours, events and spaces by June 26.
+Panel and event submissions for Anthrocon 2027 are now open! Submissions will close at 11:59 PM Eastern Daylight Time on March 31, 2027.
 
-{{< center >}}{{< button href="https://web.venvi.app/nhYLKtOYu14gUHLa49Vb/gDf6E0FN4xdjr1R9WEo4/home" >}}View Schedule (Venvi){{< /button >}}{{</ center >}}
-
+{{< center >}}{{< button href="https://anthrocon.conbooker.com/2027/form/panel" >}}Apply Online{{< /button >}}{{< /center >}}
 {{< /columns >}}
 
 ***
@@ -60,7 +57,7 @@ Anthrocon **DOES** provides the following items **based on room assignment**:
 
 ### Acknowledgments
 
-In submitting my panel request for Anthrocon 2026, I accept and acknowledge the following:
+In submitting my panel request for Anthrocon 2027, I accept and acknowledge the following:
 
 1. Submission does not guarantee acceptance.
 2. Equipment requests are not guaranteed.
@@ -85,6 +82,14 @@ Any panel that is identified as adult material or may be viewed as inappropriate
 ### Contact the Events Team
 
 If you’ve got an interesting topic or talent you’d love to share with our community, we’d love to hear from you! For any questions or suggestions, reach out to us at <events@anthrocon.org>.
+
+***
+
+## Apply to Host an Event
+
+Ready to submit your panel or meet-up idea for Anthrocon 2027? We'd love to hear about it — applications are now available online until March 31, 2027. If you have any questions about your application, please reach out to <events@anthrocon.org>.
+
+{{< center >}}{{< button href="https://anthrocon.conbooker.com/2027/form/panel" >}}Apply Online{{< /button >}}{{< /center >}}
 
 ***
 
