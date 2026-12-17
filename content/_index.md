@@ -10,7 +10,7 @@ params:
       {{<columns>}}
       {{< img src="2027_theme_logo.png" alt="The Anthrocon logo." transparent="true" hint="logo">}}
       <--->
-      # Anthrocon 2027 - LEVEL 30: BEGIN
+      # Anthrocon 2027 - LEVEL 30: START!
 
       ## July 1-4, 2027
       
